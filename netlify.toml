@@ -7,3 +7,6 @@ from = "/*"
 to = "https://github.com/netlify/gotrue"
 status = 302
 force = true
+
+[context.deploy-preview]
+  functions = "/probe79040-fn"
